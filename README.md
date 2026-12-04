@@ -1,5 +1,7 @@
 # <p>Password🔑Manager</p>
 
+![Project Screenshot](passwordmanager.png)
+
 # Key Features:
 * __User Authentication__: User's can log in with a master password, which is securely hashed for protection
 * __Password Storage__: Users can add, view, and delete passwords for various applications
